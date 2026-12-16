@@ -1,0 +1,53 @@
+{"t": 1797384652.837197, "node": "planner", "event": "planner_ready", "level": "info", "data": {"algorithm": "A* (B)", "neighbors": 8, "heuristic": "octile", "weight": 1.0, "safety_margin": 0.7, "smoothing": "until_stable"}}
+{"t": 1797384653.0597608, "node": "mission_manager", "event": "mission_config", "level": "info", "data": {"variant": 22, "route": "R08", "waypoints": 5, "target_sign": -1.0, "waypoint_tolerance": 0.1, "takeoff_altitude": 1.5}}
+{"t": 1797384772.2376661, "node": "mission_manager", "event": "ekf_origin_set", "level": "info", "data": {"lat": -35.36324691772461, "lon": 149.1653289794922}}
+{"t": 1797384773.1372652, "node": "mission_manager", "event": "system_ready", "level": "info", "data": {}}
+{"t": 1797384773.1388493, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "WAIT_READY", "new": "SET_GUIDED", "reason": "ready"}}
+{"t": 1797384774.3089802, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "SET_GUIDED", "new": "ARMING", "reason": "guided"}}
+{"t": 1797384775.2930558, "node": "mission_manager", "event": "mission_started", "level": "info", "data": {"waypoint_tolerance": 0.1}}
+{"t": 1797384775.294535, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "ARMING", "new": "TAKEOFF", "reason": "armed"}}
+{"t": 1797384802.285425, "node": "mission_manager", "event": "takeoff_done", "level": "info", "data": {"altitude": 1.350000023841858, "x0": 0.024, "y0": 0.02, "targets": [[-5.776, -1.38], [-8.176, -0.48], [-6.976, 0.42], [-5.176, 1.12], [-3.976, 0.12]]}}
+{"t": 1797384802.2873251, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "TAKEOFF", "new": "PLANNING", "reason": "altitude_reached"}}
+{"t": 1797384802.289366, "node": "mission_manager", "event": "goal_sent", "level": "info", "data": {"index": 1, "goal_id": 1, "x": -5.776, "y": -1.38}}
+{"t": 1797384802.7952619, "node": "planner", "event": "path_planned", "level": "info", "data": {"plan_id": 1, "goal_id": 1, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 335, "time_ms": 15.503155999795126, "length_m": 5.965981085915755, "straight": 88, "diagonal": 28, "turns": 0, "raw_cells": 117, "points": 2, "cost": 127.59797974644658, "path": [[0.024, 0.021], [-5.776, -1.38]]}}
+{"t": 1797384803.2314165, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 1}}
+{"t": 1797384803.2328634, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "FOLLOWING"}}
+{"t": 1797384861.073614, "node": "mission_manager", "event": "waypoint_reached", "level": "info", "data": {"index": 1, "target": [-5.776, -1.38], "actual": [-5.737, -1.367], "error": 0.0408, "tolerance": 0.1}}
+{"t": 1797384861.076501, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}}
+{"t": 1797384861.08832, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "IDLE"}}
+{"t": 1797384867.2506196, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "HOLD", "new": "PLANNING", "reason": "next_waypoint"}}
+{"t": 1797384867.2544572, "node": "mission_manager", "event": "goal_sent", "level": "info", "data": {"index": 2, "goal_id": 2, "x": -8.176, "y": -0.48}}
+{"t": 1797384867.8503892, "node": "planner", "event": "path_planned", "level": "info", "data": {"plan_id": 2, "goal_id": 2, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 115, "time_ms": 6.1759360005453345, "length_m": 2.5096804717877883, "straight": 29, "diagonal": 18, "turns": 0, "raw_cells": 48, "points": 2, "cost": 54.45584412271567, "path": [[-5.823, -1.353], [-8.176, -0.48]]}}
+{"t": 1797384868.2927487, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 2}}
+{"t": 1797384868.2944543, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "FOLLOWING"}}
+{"t": 1797384902.544894, "node": "mission_manager", "event": "waypoint_reached", "level": "info", "data": {"index": 2, "target": [-8.176, -0.48], "actual": [-8.152, -0.477], "error": 0.0238, "tolerance": 0.1}}
+{"t": 1797384902.5471697, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}}
+{"t": 1797384902.5483632, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "IDLE"}}
+{"t": 1797384909.096289, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "HOLD", "new": "PLANNING", "reason": "next_waypoint"}}
+{"t": 1797384909.1099029, "node": "mission_manager", "event": "goal_sent", "level": "info", "data": {"index": 3, "goal_id": 3, "x": -6.976, "y": 0.42}}
+{"t": 1797384909.6071277, "node": "planner", "event": "path_planned", "level": "info", "data": {"plan_id": 3, "goal_id": 3, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 152, "time_ms": 4.342989000178932, "length_m": 1.5469428847350075, "straight": 7, "diagonal": 18, "turns": 0, "raw_cells": 26, "points": 2, "cost": 32.45584412271572, "path": [[-8.244, -0.466], [-6.976, 0.42]]}}
+{"t": 1797384910.311317, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 3}}
+{"t": 1797384910.3121684, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "FOLLOWING"}}
+{"t": 1797384939.5813022, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "IDLE"}}
+{"t": 1797384939.5724854, "node": "mission_manager", "event": "waypoint_reached", "level": "info", "data": {"index": 3, "target": [-6.976, 0.42], "actual": [-6.999, 0.385], "error": 0.0418, "tolerance": 0.1}}
+{"t": 1797384939.6166253, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}}
+{"t": 1797384945.4203815, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "HOLD", "new": "PLANNING", "reason": "next_waypoint"}}
+{"t": 1797384945.4229655, "node": "mission_manager", "event": "goal_sent", "level": "info", "data": {"index": 4, "goal_id": 4, "x": -5.176, "y": 1.12}}
+{"t": 1797384946.2034292, "node": "planner", "event": "path_planned", "level": "info", "data": {"plan_id": 4, "goal_id": 4, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 309, "time_ms": 8.02658100019471, "length_m": 1.8632715714798593, "straight": 21, "diagonal": 14, "turns": 0, "raw_cells": 36, "points": 2, "cost": 40.79898987322332, "path": [[-6.91, 0.439], [-5.176, 1.12]]}}
+{"t": 1797384946.7349558, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 4}}
+{"t": 1797384946.740454, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "FOLLOWING"}}
+{"t": 1797384975.7545254, "node": "mission_manager", "event": "waypoint_reached", "level": "info", "data": {"index": 4, "target": [-5.176, 1.12], "actual": [-5.209, 1.111], "error": 0.0349, "tolerance": 0.1}}
+{"t": 1797384975.7561219, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}}
+{"t": 1797384975.7584786, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "IDLE"}}
+{"t": 1797384981.8805995, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "HOLD", "new": "PLANNING", "reason": "next_waypoint"}}
+{"t": 1797384981.883333, "node": "mission_manager", "event": "goal_sent", "level": "info", "data": {"index": 5, "goal_id": 5, "x": -3.976, "y": 0.12}}
+{"t": 1797384982.5599818, "node": "planner", "event": "path_planned", "level": "info", "data": {"plan_id": 5, "goal_id": 5, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 66, "time_ms": 4.010783000012452, "length_m": 1.5286513561196764, "straight": 2, "diagonal": 21, "turns": 0, "raw_cells": 24, "points": 2, "cost": 31.69848480983501, "path": [[-5.104, 1.151], [-3.976, 0.12]]}}
+{"t": 1797384983.4234104, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 5}}
+{"t": 1797384983.4362345, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "FOLLOWING"}}
+{"t": 1797385012.7507203, "node": "mission_manager", "event": "waypoint_reached", "level": "info", "data": {"index": 5, "target": [-3.976, 0.12], "actual": [-4.002, 0.148], "error": 0.0386, "tolerance": 0.1}}
+{"t": 1797385012.7553256, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}}
+{"t": 1797385012.756977, "node": "path_follower", "event": "follower_state", "level": "info", "data": {"state": "IDLE"}}
+{"t": 1797385020.7208722, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "HOLD", "new": "LANDING", "reason": "last_waypoint"}}
+{"t": 1797385022.0091815, "node": "mission_manager", "event": "land_command_sent", "level": "info", "data": {}}
+{"t": 1797385069.8390439, "node": "mission_manager", "event": "state", "level": "info", "data": {"old": "LANDING", "new": "DONE", "reason": "all_waypoints_reached"}}
+{"t": 1797385069.8480976, "node": "mission_manager", "event": "mission_finished", "level": "info", "data": {"success": true, "reason": "all_waypoints_reached", "waypoints_reached": 5, "mission_time_s": 46.00000000000001}}

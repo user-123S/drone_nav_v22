@@ -1,0 +1,71 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-16-01-30-50-474343-docker-desktop-233
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [safety_monitor-1]: process started with pid [235]
+[INFO] [planner-2]: process started with pid [237]
+[INFO] [path_follower-3]: process started with pid [239]
+[INFO] [logger-4]: process started with pid [241]
+[INFO] [mission_manager-5]: process started with pid [243]
+[logger-4] [INFO] [1797384652.907614413] [logger]: Журнал: /root/drone_nav_logs/20261216_013052_tol_010_r2
+[planner-2] [INFO] [1797384652.954174911] [planner]: [planner_ready] {"algorithm": "A* (B)", "neighbors": 8, "heuristic": "octile", "weight": 1.0, "safety_margin": 0.7, "smoothing": "until_stable"}
+[mission_manager-5] [INFO] [1797384653.118863045] [mission_manager]: [mission_config] {"variant": 22, "route": "R08", "waypoints": 5, "target_sign": -1.0, "waypoint_tolerance": 0.1, "takeoff_altitude": 1.5}
+[mission_manager-5] [INFO] [1797384772.242435389] [mission_manager]: [ekf_origin_set] {"lat": -35.36324691772461, "lon": 149.1653289794922}
+[mission_manager-5] [INFO] [1797384773.138538427] [mission_manager]: [system_ready] {}
+[mission_manager-5] [INFO] [1797384773.139930131] [mission_manager]: [state] {"old": "WAIT_READY", "new": "SET_GUIDED", "reason": "ready"}
+[mission_manager-5] [INFO] [1797384774.310510769] [mission_manager]: [state] {"old": "SET_GUIDED", "new": "ARMING", "reason": "guided"}
+[mission_manager-5] [INFO] [1797384775.294292010] [mission_manager]: [mission_started] {"waypoint_tolerance": 0.1}
+[mission_manager-5] [INFO] [1797384775.295644704] [mission_manager]: [state] {"old": "ARMING", "new": "TAKEOFF", "reason": "armed"}
+[mission_manager-5] [INFO] [1797384802.286784493] [mission_manager]: [takeoff_done] {"altitude": 1.350000023841858, "x0": 0.024, "y0": 0.02, "targets": [[-5.776, -1.38], [-8.176, -0.48], [-6.976, 0.42], [-5.176, 1.12], [-3.976, 0.12]]}
+[mission_manager-5] [INFO] [1797384802.288508055] [mission_manager]: [state] {"old": "TAKEOFF", "new": "PLANNING", "reason": "altitude_reached"}
+[mission_manager-5] [INFO] [1797384802.290591988] [mission_manager]: [goal_sent] {"index": 1, "goal_id": 1, "x": -5.776, "y": -1.38}
+[planner-2] [INFO] [1797384802.797631162] [planner]: [path_planned] {"plan_id": 1, "goal_id": 1, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 335, "time_ms": 15.503155999795126, "length_m": 5.965981085915755, "straight": 88, "diagonal": 28, "turns": 0, "raw_cells": 117, "points": 2, "cost": 127.59797974644658, "path": [[0.024, 0.021], [-5.776, -1.38]]}
+[mission_manager-5] [INFO] [1797384803.232472230] [mission_manager]: [state] {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 1}
+[path_follower-3] [INFO] [1797384803.273917782] [path_follower]: [follower_state] {"state": "FOLLOWING"}
+[mission_manager-5] [INFO] [1797384861.075970142] [mission_manager]: [waypoint_reached] {"index": 1, "target": [-5.776, -1.38], "actual": [-5.737, -1.367], "error": 0.0408, "tolerance": 0.1}
+[mission_manager-5] [INFO] [1797384861.079437757] [mission_manager]: [state] {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}
+[path_follower-3] [INFO] [1797384861.090253629] [path_follower]: [follower_state] {"state": "IDLE"}
+[mission_manager-5] [INFO] [1797384867.252981299] [mission_manager]: [state] {"old": "HOLD", "new": "PLANNING", "reason": "next_waypoint"}
+[mission_manager-5] [INFO] [1797384867.255738426] [mission_manager]: [goal_sent] {"index": 2, "goal_id": 2, "x": -8.176, "y": -0.48}
+[planner-2] [INFO] [1797384867.852422443] [planner]: [path_planned] {"plan_id": 2, "goal_id": 2, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 115, "time_ms": 6.1759360005453345, "length_m": 2.5096804717877883, "straight": 29, "diagonal": 18, "turns": 0, "raw_cells": 48, "points": 2, "cost": 54.45584412271567, "path": [[-5.823, -1.353], [-8.176, -0.48]]}
+[mission_manager-5] [INFO] [1797384868.294073940] [mission_manager]: [state] {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 2}
+[path_follower-3] [INFO] [1797384868.295535447] [path_follower]: [follower_state] {"state": "FOLLOWING"}
+[mission_manager-5] [INFO] [1797384902.546752179] [mission_manager]: [waypoint_reached] {"index": 2, "target": [-8.176, -0.48], "actual": [-8.152, -0.477], "error": 0.0238, "tolerance": 0.1}
+[mission_manager-5] [INFO] [1797384902.548275994] [mission_manager]: [state] {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}
+[path_follower-3] [INFO] [1797384902.560883620] [path_follower]: [follower_state] {"state": "IDLE"}
+[mission_manager-5] [INFO] [1797384909.105438594] [mission_manager]: [state] {"old": "HOLD", "new": "PLANNING", "reason": "next_waypoint"}
+[mission_manager-5] [INFO] [1797384909.111932130] [mission_manager]: [goal_sent] {"index": 3, "goal_id": 3, "x": -6.976, "y": 0.42}
+[planner-2] [INFO] [1797384909.609559873] [planner]: [path_planned] {"plan_id": 3, "goal_id": 3, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 152, "time_ms": 4.342989000178932, "length_m": 1.5469428847350075, "straight": 7, "diagonal": 18, "turns": 0, "raw_cells": 26, "points": 2, "cost": 32.45584412271572, "path": [[-8.244, -0.466], [-6.976, 0.42]]}
+[mission_manager-5] [INFO] [1797384910.312601192] [mission_manager]: [state] {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 3}
+[path_follower-3] [INFO] [1797384910.313478283] [path_follower]: [follower_state] {"state": "FOLLOWING"}
+[path_follower-3] [INFO] [1797384939.594884868] [path_follower]: [follower_state] {"state": "IDLE"}
+[mission_manager-5] [INFO] [1797384939.616326837] [mission_manager]: [waypoint_reached] {"index": 3, "target": [-6.976, 0.42], "actual": [-6.999, 0.385], "error": 0.0418, "tolerance": 0.1}
+[mission_manager-5] [INFO] [1797384939.617832496] [mission_manager]: [state] {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}
+[mission_manager-5] [INFO] [1797384945.422259611] [mission_manager]: [state] {"old": "HOLD", "new": "PLANNING", "reason": "next_waypoint"}
+[mission_manager-5] [INFO] [1797384945.424315896] [mission_manager]: [goal_sent] {"index": 4, "goal_id": 4, "x": -5.176, "y": 1.12}
+[planner-2] [INFO] [1797384946.204870584] [planner]: [path_planned] {"plan_id": 4, "goal_id": 4, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 309, "time_ms": 8.02658100019471, "length_m": 1.8632715714798593, "straight": 21, "diagonal": 14, "turns": 0, "raw_cells": 36, "points": 2, "cost": 40.79898987322332, "path": [[-6.91, 0.439], [-5.176, 1.12]]}
+[mission_manager-5] [INFO] [1797384946.736333506] [mission_manager]: [state] {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 4}
+[path_follower-3] [INFO] [1797384946.741893362] [path_follower]: [follower_state] {"state": "FOLLOWING"}
+[mission_manager-5] [INFO] [1797384975.755872576] [mission_manager]: [waypoint_reached] {"index": 4, "target": [-5.176, 1.12], "actual": [-5.209, 1.111], "error": 0.0349, "tolerance": 0.1}
+[mission_manager-5] [INFO] [1797384975.756942438] [mission_manager]: [state] {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}
+[path_follower-3] [INFO] [1797384975.759707305] [path_follower]: [follower_state] {"state": "IDLE"}
+[mission_manager-5] [INFO] [1797384981.882254688] [mission_manager]: [state] {"old": "HOLD", "new": "PLANNING", "reason": "next_waypoint"}
+[mission_manager-5] [INFO] [1797384981.884666745] [mission_manager]: [goal_sent] {"index": 5, "goal_id": 5, "x": -3.976, "y": 0.12}
+[planner-2] [INFO] [1797384982.564639855] [planner]: [path_planned] {"plan_id": 5, "goal_id": 5, "replan": false, "reason": "new_goal", "algorithm": "A* (B)", "found": true, "expanded": 66, "time_ms": 4.010783000012452, "length_m": 1.5286513561196764, "straight": 2, "diagonal": 21, "turns": 0, "raw_cells": 24, "points": 2, "cost": 31.69848480983501, "path": [[-5.104, 1.151], [-3.976, 0.12]]}
+[mission_manager-5] [INFO] [1797384983.424743745] [mission_manager]: [state] {"old": "PLANNING", "new": "FOLLOWING", "reason": "path_ready", "plan_id": 5}
+[path_follower-3] [INFO] [1797384983.437228186] [path_follower]: [follower_state] {"state": "FOLLOWING"}
+[mission_manager-5] [INFO] [1797385012.752597934] [mission_manager]: [waypoint_reached] {"index": 5, "target": [-3.976, 0.12], "actual": [-4.002, 0.148], "error": 0.0386, "tolerance": 0.1}
+[path_follower-3] [INFO] [1797385012.758613539] [path_follower]: [follower_state] {"state": "IDLE"}
+[mission_manager-5] [INFO] [1797385012.760456347] [mission_manager]: [state] {"old": "FOLLOWING", "new": "HOLD", "reason": "waypoint_reached"}
+[mission_manager-5] [INFO] [1797385020.725001901] [mission_manager]: [state] {"old": "HOLD", "new": "LANDING", "reason": "last_waypoint"}
+[mission_manager-5] [INFO] [1797385022.010441444] [mission_manager]: [land_command_sent] {}
+[mission_manager-5] [INFO] [1797385069.847690780] [mission_manager]: [state] {"old": "LANDING", "new": "DONE", "reason": "all_waypoints_reached"}
+[mission_manager-5] [INFO] [1797385069.849323297] [mission_manager]: [mission_finished] {"success": true, "reason": "all_waypoints_reached", "waypoints_reached": 5, "mission_time_s": 46.00000000000001}
+[logger-4] [INFO] [1797385069.882044560] [logger]: Підсумок місії: {"planned_length_m": 13.415, "traveled_distance_m": 13.826, "planning_time_ms": 38.06, "expanded_cells": 977, "replans": 0, "straight_transitions": 147, "diagonal_transitions": 99, "turns": 0, "mission_time_s": 46.0, "min_distance_m": 0.809, "mean_wp_error_m": 0.036, "max_wp_error_m": 0.0418, "waypoints_reached": 5, "success": true, "experiment": "tol_010_r2", "variant": 22, "algorithm": "B", "waypoint_tolerance": 0.1, "safety_margin": 0.7, "max_speed": 0.7, "smoothing": "until_stable", "finish_reason": "all_waypoints_reached"}
+[INFO] [logger-4]: process has finished cleanly [pid 241]
+[INFO] [mission_manager-5]: sending signal 'SIGINT' to process[mission_manager-5]
+[INFO] [path_follower-3]: sending signal 'SIGINT' to process[path_follower-3]
+[INFO] [planner-2]: sending signal 'SIGINT' to process[planner-2]
+[INFO] [safety_monitor-1]: sending signal 'SIGINT' to process[safety_monitor-1]
+[INFO] [planner-2]: process has finished cleanly [pid 237]
+[INFO] [mission_manager-5]: process has finished cleanly [pid 243]
+[INFO] [path_follower-3]: process has finished cleanly [pid 239]
+[INFO] [safety_monitor-1]: process has finished cleanly [pid 235]

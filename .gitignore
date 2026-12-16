@@ -1,0 +1,15 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/
+drone_nav_logs/
+*.bag
+
+logs/debug_before_fixes/
+.coverage
+logs/sim.log
+logs/*_shots_*/
+logs/mission_shots_*.log

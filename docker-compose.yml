@@ -1,0 +1,24 @@
+services:
+  drone:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: drone_nav:humble
+    network_mode: host
+    ipc: host
+    stdin_open: true
+    tty: true
+    environment:
+      - DISPLAY=${DISPLAY:-:0}
+      - WAYLAND_DISPLAY=${WAYLAND_DISPLAY:-wayland-0}
+      - XDG_RUNTIME_DIR=/mnt/wslg/runtime-dir
+      - PULSE_SERVER=/mnt/wslg/PulseServer
+      - LIBGL_ALWAYS_SOFTWARE=${LIBGL_ALWAYS_SOFTWARE:-0}
+      - QT_X11_NO_MITSHM=1
+      - GZ_SIM_RESOURCE_PATH=/root/ardu_ws/install/ardupilot_gazebo/share
+      - SDF_PATH=/root/ardu_ws/install/ardupilot_gazebo/share
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - /mnt/wslg:/mnt/wslg
+      - ./src/drone_nav:/root/ardu_ws/src/drone_nav
+      - ./logs:/root/drone_nav_logs

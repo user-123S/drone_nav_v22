@@ -1,0 +1,77 @@
+mission_manager:
+  ros__parameters:
+    variant: 22
+    route_code: "R08"
+    route_dx: [5.8, 8.2, 7.0, 5.2, 4.0]
+    route_dy: [1.4, 0.5, -0.4, -1.1, -0.1]
+    target_sign: -1.0
+    takeoff_altitude: 1.5
+    waypoint_tolerance: 0.20
+    hold_time: 0.5
+    map_frame: "map"
+    base_frame: "base_link"
+    guided_mode: 4
+    land_mode: 9
+    service_timeout: 5.0
+    service_retries: 3
+    ready_timeout: 120.0
+    takeoff_timeout: 40.0
+    plan_timeout: 5.0
+    replan_timeout: 10.0
+    segment_timeout: 90.0
+    mission_timeout: 600.0
+    ap_prefix: "/ap/v1"
+    wait_for_origin: true
+    use_ap_status: true
+    rate_hz: 10.0
+
+planner:
+  ros__parameters:
+    algorithm: "B"
+    neighbors: 0
+    heuristic: ""
+    weight: -1.0
+    safety_margin: 0.7
+    occupied_threshold: 50
+    allow_unknown: true
+    unknown_cost: 3.0
+    smoothing: "until_stable"
+    map_frame: "map"
+    base_frame: "base_link"
+    blocked_check_period: 0.5
+    mark_scan_on_replan: true
+    mark_scan_range: 3.0
+
+path_follower:
+  ros__parameters:
+    ap_prefix: "/ap/v1"
+    max_speed: 0.7
+    min_speed: 0.1
+    slowdown_radius: 1.0
+    lookahead: 0.6
+    rate_hz: 20.0
+    cmd_frame: "map"
+    cmd_rotation_deg: 90.0
+    stop_distance: 0.8
+    path_clearance: 0.3
+    critical_distance: 0.35
+    map_frame: "map"
+    base_frame: "base_link"
+
+safety_monitor:
+  ros__parameters:
+    data_timeout: 1.5
+    critical_distance: 0.35
+    critical_hold: 3.0
+    map_frame: "map"
+    base_frame: "base_link"
+    rate_hz: 10.0
+
+logger:
+  ros__parameters:
+    log_dir: "~/drone_nav_logs"
+    experiment_name: "baseline"
+    experiment_csv: "experiments.csv"
+    map_frame: "map"
+    base_frame: "base_link"
+    rate_hz: 10.0
